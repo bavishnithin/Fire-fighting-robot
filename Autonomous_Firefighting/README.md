@@ -5,6 +5,7 @@ This folder contains the Python programs for autonomous operation of the firefig
 ## Files
 - `auto_fire.py` – Main autonomous control program.
 - `view_auto_fire.py` – Displays the live camera feed on the laptop.
+- best.pt – YOLO model weights required for fire detection. Keep this file on the Raspberry Pi at the path specified in auto_fire.py. Download from the link in main README file.
 
 ## Dependencies
 - **Raspberry Pi:** Python 3, Ultralytics, PyTorch, OpenCV, RPi.GPIO.
